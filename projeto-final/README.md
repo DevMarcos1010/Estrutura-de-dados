@@ -109,4 +109,4 @@ Veredito: Foi possível ordenar o grafo. É um DAG (grafo direcional acíclico)
 ```
 ## Link para o vídeo
 
-(👉 Clique aqui 👈)[https://]
+[👉 Clique aqui 👈](https://drive.google.com/file/d/1PRXTzxK77R8lOdTw6U8E3YGoTFOkrbDk/view?usp=sharing)]
